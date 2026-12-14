@@ -1,0 +1,6 @@
+@_14_UserManagementAPI_HostAddress = http://localhost:5120
+
+GET {{_14_UserManagementAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
